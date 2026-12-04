@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>dotnet_core</RootNamespace>
+    <Nullable>enable</Nullable>
+
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\Conformity.cs" Link="Conformity.cs" />
+    <Compile Include="..\..\TestArgon2Parameters.cs" Link="TestArgon2Parameters.cs" />
+    <Compile Include="..\..\TestClasses.cs" Link="TestClasses.cs" />
+    <Compile Include="..\..\TestData.cs" Link="TestData.cs" />
+    <Compile Include="..\..\TestManaged.cs" Link="TestManaged.cs" />
+    <Compile Include="..\..\TestObjects.cs" Link="TestObjects.cs" />
+    <Compile Include="..\..\TestStreams.cs" Link="TestStreams.cs" />
+    <Compile Include="..\..\TestNative.cs" Link="TestNative.cs" />
+    <Compile Include="..\..\TestUtils.cs" Link="TestUtils.cs" />
+    <Compile Include="..\..\TestLegacy.cs" Link="TestLegacy.cs" />
+    <Compile Include="..\..\PostQuantum.cs" Link="PostQuantum.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Devolutions.Crypto.Core" Version="*" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.7.1" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.7.1" />
+    <PackageReference Include="coverlet.collector" Version="3.2.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,68 @@
+﻿<?xml version="1.0"?>
+<package>
+    <metadata>
+        <id>Devolutions.Crypto.Core</id>
+        <version>$version$</version>
+        <authors>Devolutions Inc</authors>
+        <description>Devolutions Cryptographic Library For the .NET Core Platform (supported Windows, Linux, Mac, iOS, Android) </description>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <copyright>Copyright 2022 @ Devolutions Inc</copyright>
+        <license type="expression">Apache-2.0 OR MIT</license>
+        <projectUrl>https://github.com/Devolutions/devolutions-crypto</projectUrl>
+    </metadata>
+    <files>
+
+    <!-- General Purpose Managed Library-->
+    <file src="../../dotnet-core/bin/Devolutions.Crypto.dll" target="lib/netstandard2.0/Devolutions.Crypto.dll" />
+    <file src="../../dotnet-core/bin/Devolutions.Crypto.pdb" target="lib/netstandard2.0/Devolutions.Crypto.pdb" />
+
+    <!-- .Net Framework Library-->
+    <file src="../../dotnet-framework/bin/Devolutions.Crypto.dll" target="lib/net48/Devolutions.Crypto.dll" />
+    <file src="../../dotnet-framework/bin/Devolutions.Crypto.pdb" target="lib/net48/Devolutions.Crypto.pdb" />
+
+    <!-- iOS Specific Managed Library -->
+    <file src="../../ios/bin/Devolutions.Crypto.dll" target="runtimes/ios/lib/netstandard2.0/Devolutions.Crypto.dll" />
+    <file src="../../ios/bin/Devolutions.Crypto.pdb" target="runtimes/ios/lib/netstandard2.0/Devolutions.Crypto.pdb" />
+
+    <!-- Browser Specific Managed Library -->
+    <file src="../../browser-wasm/bin/Devolutions.Crypto.dll" target="runtimes/browser-wasm/lib/netstandard2.0/Devolutions.Crypto.dll" />
+    <file src="../../browser-wasm/bin/Devolutions.Crypto.pdb" target="runtimes/browser-wasm/lib/netstandard2.0/Devolutions.Crypto.pdb" />
+
+    <!-- Windows Native Libraries -->
+    <file src="../../windows/DevolutionsCrypto-x64.dll" target="runtimes/win-x64/native/DevolutionsCrypto.dll"/>
+    <file src="../../windows/DevolutionsCrypto-x86.dll" target="runtimes/win-x86/native/DevolutionsCrypto.dll"/>
+    <file src="../../windows/DevolutionsCrypto-arm64.dll" target="runtimes/win-arm64/native/DevolutionsCrypto.dll"/>
+
+    <!-- Linux Native Libraries -->
+    <file src="../../linux/libDevolutionsCrypto-x64.so" target="runtimes/linux-x64/native/libDevolutionsCrypto.so"/>
+    <file src="../../linux/libDevolutionsCrypto-x86.so" target="runtimes/linux-x86/native/libDevolutionsCrypto.so"/>
+    <file src="../../linux/libDevolutionsCrypto-arm64.so" target="runtimes/linux-arm64/native/libDevolutionsCrypto.so"/>
+
+    <!-- macOS Native Libraries -->
+    <file src="../../macos/x86_64/libDevolutionsCrypto.dylib" target="runtimes/osx-x64/native/libDevolutionsCrypto.dylib"/>
+    <file src="../../macos/aarch64/libDevolutionsCrypto.dylib" target="runtimes/osx-arm64/native/libDevolutionsCrypto.dylib"/>
+
+    <!-- iOS Native Libraries -->
+    <file src="../../ios/libDevolutionsCrypto.xcframework/Info.plist" target="runtimes/ios/native/libDevolutionsCrypto.xcframework/Info.plist"/>
+    <file src="../../ios/libDevolutionsCrypto.xcframework/ios-arm64/libDevolutionsCrypto.framework/libDevolutionsCrypto" target="runtimes/ios/native/libDevolutionsCrypto.xcframework/ios-arm64/libDevolutionsCrypto.framework/libDevolutionsCrypto"/>
+    <file src="../../ios/libDevolutionsCrypto.xcframework/ios-arm64/libDevolutionsCrypto.framework/Info.plist" target="runtimes/ios/native/libDevolutionsCrypto.xcframework/ios-arm64/libDevolutionsCrypto.framework/Info.plist"/>
+
+    <file src="../../ios/libDevolutionsCrypto.xcframework/ios-arm64_x86_64-simulator/libDevolutionsCrypto.framework/libDevolutionsCrypto" target="runtimes/ios/native/libDevolutionsCrypto.xcframework/ios-arm64_x86_64-simulator/libDevolutionsCrypto.framework/libDevolutionsCrypto"/>
+    <file src="../../ios/libDevolutionsCrypto.xcframework/ios-arm64_x86_64-simulator/libDevolutionsCrypto.framework/Info.plist" target="runtimes/ios/native/libDevolutionsCrypto.xcframework/ios-arm64_x86_64-simulator/libDevolutionsCrypto.framework/Info.plist"/>
+
+    <!-- Android Native Libraries -->
+    <file src="../../android/aarch64/libDevolutionsCrypto.so" target="runtimes/android-arm64/native/libDevolutionsCrypto.so"/>
+    <file src="../../android/armv7/libDevolutionsCrypto.so" target="runtimes/android-arm/native/libDevolutionsCrypto.so"/>
+    <file src="../../android/i686/libDevolutionsCrypto.so" target="runtimes/android-x86/native/libDevolutionsCrypto.so"/>
+    <file src="../../android/x86_64/libDevolutionsCrypto.so" target="runtimes/android-x64/native/libDevolutionsCrypto.so"/>
+
+    <!-- Browser Wasm -->
+    <file src="../../browser-wasm/libDevolutionsCrypto.a" target="runtimes/browser-wasm/native/libDevolutionsCrypto.a"/>
+
+    <!-- Required for iOS and Android -->
+    <file src="Devolutions.Crypto.Core.props" target="build/netstandard2.0/Devolutions.Crypto.Core.props"/>
+
+    <!-- Required for Windows (.Net Framework) -->
+    <file src="Devolutions.Crypto.Core.targets" target="build/net48/Devolutions.Crypto.Core.targets"/>
+</files>
+</package>

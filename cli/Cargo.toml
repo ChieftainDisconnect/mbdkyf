@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "devolutions-crypto-cli"
+version.workspace = true
+authors = ["Devolutions <network@devolutions.net>"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+devolutions-crypto = {path = ".."}
+clap = { version = "4", features = ["derive"] }

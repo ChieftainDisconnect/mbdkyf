@@ -1,0 +1,16 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "devolutions-crypto-uniffi"
+edition = "2024"
+description = "UniFFI bindings for devolutions-crypto"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Devolutions/devolutions-crypto"
+version.workspace = true
+
+[lib]
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+devolutions-crypto = { path = "../../" }
+uniffi = { workspace = true }
+rust-argon2 = { workspace = true }

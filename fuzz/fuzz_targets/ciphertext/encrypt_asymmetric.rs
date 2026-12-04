@@ -1,0 +1,18 @@
+#![no_main]
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+use arbitrary::Arbitrary;
+use libfuzzer_sys::fuzz_target;
+
+use devolutions_crypto::ciphertext::{CiphertextVersion, encrypt_asymmetric};
+use devolutions_crypto::key::PublicKey;
+
+#[derive(Arbitrary, Clone, Debug)]
+struct Input {
+    data: Vec<u8>,
+    key: PublicKey,
+    version: CiphertextVersion,
+}
+
+fuzz_target!(|data: Input| {
+    let _ = encrypt_asymmetric(&data.data, &data.key, data.version);
+});
